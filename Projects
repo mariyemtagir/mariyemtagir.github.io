@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariyem's Animated Portfolio Website</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo">Portfolio.</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1;" class="active">Home</a>
+            <a href="#about" style="--i:2;">About</a> 
+            <a href="#skills" style="--i:3;">Skills</a>
+            <a href="#portfolio" style="--i:4;">Portfolio</a>
+            <a href="#contact" style="--i:5;">Contact</a>
+        </nav> 
+
+        
+    </header>
+
+    <!-- home section design -->
+
+        <section class="home" id="home">
+            <div class="home-content">
+                <h3>Hello, It's Me</h3>
+                <h1>Mariyem Tagir</h1>
+                <h3>And I'm a <span class="multiple-text"></span></h3>
+                <p>Please feel free to connect with me or download my resume for a deeper look into my expertise!</p>
+                    <div class="social-media">
+                        <a href="https://www.linkedin.com/in/mariyemtagir" style="--i:7" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                        <a href="https://www.instagram.com/mariyemtagir?igsh=M3I3Y3Nlb2pobjV6&utm_source=qr" style="--i:7" target="_blank"><i class='bx bxl-instagram'></i></a>
+                </div>
+                <a href="images/mariyemresume.pdf" class="btn" download="mariyemresume.pdf">Download CV</a>
+            </div>
+
+            <div class="home-img">
+                <img src="images/mariyem2.jpg" alt="Mariyem">
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-img">
+                <img src="images/mariyem.jpg" alt="mariyem">
+            </div>
+
+            <div class="about-content">
+                <h2 class="heading">About <span>Me</span></h2>
+                <h3>Computer Science Major</h3>
+                <p>Hello! I'm a first-generation immigrant student with a passion for computer science, specifically in the area of front-end development. My journey in computer science began with my curiosity about how technology can be used to create intuitive and user-friendly interfaces. As I delved deeper into this field, my fascination with coding and design only grew.
+
+                    My experience as an immigrant has taught me the value of perseverance and adaptability—qualities that I bring to my work in front-end development. I am constantly seeking to learn new technologies and frameworks to enhance my skills. My goal is to build accessible, engaging, and responsive websites that provide a seamless user experience.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+        </section>
+
+ <!-- Skills section -->
+ <section class="skills" id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+    <div class="skills-container">
+        <!-- Skill box 1 -->
+        <div class='skills-box'>
+            <i class='bx bxs-paint'></i>
+            <h3>Programming</h3>
+            <p>Proficcent in a wide range of languages including, but not limited to, C++,HTML,CSS,Python,Java/Javascript etc.I can develop a wide range of software solutions, from web applications to complex algorithms, showcasing versatility in programming.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <!-- Skill box 2 -->
+        <div class='skills-box'>
+            <i class='bx bx-code-alt'></i>
+            <h3>Web Development</h3>
+            <p>Skilled in SQL for robust database management and proficient in Tableau for insightful data visualization, I excel at transforming data into actionable insights to drive decision-making.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <!-- Skill box 3 -->
+        <div class='skills-box'>
+            <i class='bx bx-bar-chart-alt'></i>
+            <h3>File Processing and Data Sequencing</h3>
+            <p>With a strong command of file processing and data sequencing techniques, I efficiently organize, manage, and analyze large datasets, ensuring data integrity and accessibility for various applications.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio section -->
+<section class="portfolio" id="portfolio">
+    <h2 class="heading">Latest <span>Project</span></h2>
+    <div class="portfolio-container">
+        <!-- Portfolio box 1 -->
+        <div class="portfolio-box">
+            <img src="images/pacman.jpg" alt="Pacman Game">
+            <div class="portfolio-layer">
+                <h4>Pacman Game</h4>
+                <p>I designed an engaging Pac-Man game in Python and Java, capturing the classic arcade's thrill with modern programming flair. This project showcases my ability to blend logical problem-solving with creative game development, providing players with a nostalgic yet fresh gaming experience.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+        <!-- Portfolio box 2 -->
+        <div class="portfolio-box">
+            <img src="images/sudan.jpg" alt="Sudan DataBase">
+            <div class="portfolio-layer">
+                <h4>Sudan Humanitarian Crisis DataBase</h4>
+                <p>I developed a comprehensive database to document and analyze the ongoing humanitarian crisis in Sudan, utilizing advanced data management techniques to ensure accurate and timely information. This project serves as a vital tool for researchers, policymakers, and aid organizations, offering deep insights into the crisis and supporting informed decision-making to aid those affected</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+        <!-- Portfolio box 3 -->
+        <div class="portfolio-box">
+            <img src="images/smartlearningacademy.jpg" alt="Smart Learning Academy">
+            <div class="portfolio-layer">
+                <h4>Smart Learning Academy</h4>
+                <p>I created a basic data library management system tailored for a daycare, designed to streamline the tracking and organization of books and educational materials. This user-friendly system enables staff to efficiently manage inventory, check-outs, and returns, ensuring that resources are readily available to support the children's learning and development.</p>
+                <a href="#"><i class='bx bx-link-external'></i></a>
+            </div>
+        </div>
+    </div>
+
+</section>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
